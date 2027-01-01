@@ -31,3 +31,4 @@
 * 2.3.0 - Updated HTTPD/Alpine base image for the current CA trust store and security fixes; upgraded CI Node.js and npm security dependencies.
 * 2.3.1 - Updated base image to kernel528/httpd:2.4.69-3.24.3_3 after the Alpine 3.24.3_3 release.
 * 2.3.2 - Updated base image to kernel528/httpd:2.4.69-3.24.4_1 (Alpine 3.24.4); upgraded Stylelint to 18 and stylelint-config-standard to 41 from Dependabot PRs #107 and #106.
+* 2.3.3 - Updated base image to kernel528/httpd:2.4.69-3.25.1_1 (Alpine 3.25.1).
