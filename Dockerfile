@@ -1,4 +1,4 @@
-FROM kernel528/httpd:2.4.69-3.25.1_1
+FROM kernel528/httpd:2.4.72-3.25.1_1
 LABEL authors="kernel528"
 
 COPY VERSION.md /tmp/VERSION.md

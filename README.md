@@ -8,7 +8,7 @@
 This repo contains the source code for the www.kernelsanders.biz static website and its Docker image.
 
 ## Setup
-* This uses the `kernel528/httpd:2.4.69-3.25.1_1` image as the base Docker image.
+* This uses the `kernel528/httpd:2.4.72-3.25.1_1` image as the base Docker image.
 * Site content is located in `./htdocs`.
 * The Dockerfile copies `htdocs/` into the Apache web root and injects the site version during build.
 * Pull requests targeting `testing` run HTML/CSS lint and rootless exact-image site smoke checks without registry credentials or publication.
